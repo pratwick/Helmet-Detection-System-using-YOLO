@@ -1,0 +1,53 @@
+# =========================
+# Python cache and compiled files
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# =========================
+# Virtual environments
+# =========================
+venv/
+env/
+venv_new/   # If you have a new virtual environment folder
+
+# =========================
+# Jupyter Notebook checkpoints
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# OS-specific files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# IDE configurations
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# App runtime folders
+# =========================
+uploads/
+results/
+
+# =========================
+# Environment and secrets
+# =========================
+.env
+
+# =========================
+# Ignore Git internal files (Git handles this automatically, no need to include)
+# =========================
+# .git/
+# .gitignore   # Keep this file tracked!
